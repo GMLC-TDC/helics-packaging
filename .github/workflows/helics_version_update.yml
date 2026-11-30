@@ -16,7 +16,7 @@ jobs:
   update-version:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - name: Update the HELICS_VERSION file to ${{ inputs.version }}
       run: echo "${{ inputs.version }}" > HELICS_VERSION
     - name: Commit updated HELICS_VERSION file
